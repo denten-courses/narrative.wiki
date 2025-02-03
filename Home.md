@@ -2,8 +2,8 @@ Welcome to the narrative wiki!
 
 Keywords:
 
-[Plot](Plot)
-[Event](Event)
+- [Plot](Plot)
+- [Event](Event)
 
 Reading List:
 
