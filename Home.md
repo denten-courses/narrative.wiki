@@ -8,3 +8,4 @@ Keywords:
 Reading List:
 
 [Genette](Genette), Gerard, and Jonathan Culler. "Order" in Narrative Discourse: An Essay in Method. Cornell University Press, 1983.
+[Brooks] (Brooks), Peter."Repetition, Repression, and Return: Great Expectations and the Study of Plot(https://www.jstor.org/stable/468941)" in New Literary History, Vol. 11, No. 3, On Narrative and Narratives: II (Spring, 1980), pp. 503-526
