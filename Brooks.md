@@ -20,8 +20,11 @@ Peter Brooks applies **Freudian psychoanalysis** to *Great Expectations*, arguin
 - Brooks maps Pip’s life onto **four plots:**
 
 (1) Communion with the convict/criminal deviance.
+
 (2) Naterally wicious/bringing up by hand.
+
 (3) The dream of Satis House/the fairy tale.
+
 (4) The nightmare of Satis House/the witch tale.
 
 - Pairing: 2/1 = 3/4 (2 and 3 as “official” plots, 1 and 4 as “repressed” plots) → repression as one of the large “orders” of the novel
