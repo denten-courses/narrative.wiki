@@ -57,7 +57,7 @@ Brooks connects **narrative plot to Freud’s model of the psyche in *Beyond the
 ### Breakdown of plots
 
 - Pip’s detective quest to discover Estella’s origins ends up with the knowledge uncovered being useless
-- “We confront the paradox that in this most highly plotte novels-where Dickens performs all his thematic demonstra through the manipulation of plot-we witness an evident subversion and futilization of the very concept of plot” (521)
+- “We confront the paradox that in this most highly plotted novels-where Dickens performs all his thematic demonstrations through the manipulation of plot-we witness an evident subversion and futilization of the very concept of plot” (521)
 - **The two endings** of *Great Expectations:*
 1. **Dickens’ original ending** → Pip ends up alone, life that has renounced and moved beyond plot
 2. **Revised ending** → Pip reunites with Estella, conventional romantic fairy-tale ending, a **false resolution that reintroduces narrative desire**
