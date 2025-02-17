@@ -22,7 +22,7 @@
 * * Syncretism of perception: You perceive different things as identical, or members of the same category. 
 * Piaget argues that “syncretism” is richer than the theory of “immediate analogy,” because “schemas” distort your understanding of the component parts.
 
-## Syncretism of Reasoning.
+## Syncretism of Reasoning
 * “Syncretism” refers to a lack of “analysis” (136).
 * Syncretism of reasoning happens when the child associates two phrases together under a single schema, not because of a logical implication or analysis but because of a general schema. (In situations with only syncretism of reasoning, the propositions themselves are not altered in favor of a common schema.)
 * “Syncretism of understanding” happens when the child also misunderstands the separate propositions. 
