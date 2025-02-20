@@ -1,22 +1,21 @@
-Turner, Mark. Chapter I-II of _The Literary Mind_ (1996) 
-
-**Schema**: coined in a major way by [Piaget](Piaget)  describing child development, in 1927. 
+Notes: 
+ **Schema**: coined in a major way by [Piaget](Piaget)  describing child development, in 1927. 
 → Books like _The Plot Genie Index_ (1934), _Plotto_ (1928) →  spurs the production of pulp fiction in the US in the 1930s. 
 
 The notion of **schema** arises in psychology and cognitive science, and at the same time in narrative and plot. → intersection between the cognitive and narrative/literary aspects of schema. 
 
-Mark Turner, Literary Mind (1996)
+Turner, Mark. Chapter I-II of _The Literary Mind_ (1996) - Annotations 
 
-Summary of text: Chapter 1 introduces the story of Shahrazad from _One Thousand and One Nights_ (CW: sexual violence, underage) to demonstrate the power of stories as a mental device, highlighting the operations of parables, the etymology of which Turner traces to paraboles, and the act of projection 
+# Summary of text: Chapter 1 introduces the story of Shahrazad from _One Thousand and One Nights_ (CW: sexual violence, underage) to demonstrate the power of stories as a mental device, highlighting the operations of parables, the etymology of which Turner traces to paraboles, and the act of projection 
 
-Keywords 
+# Keywords: 
 
-Parable: “The essence of parable is its intricate combining of two of our basic forms of knowledge— story and projection.” (5) → The projection of stories, a kind of mechanism, a “mental process” that has other literary expressions.  
+- Parable: “The essence of parable is its intricate combining of two of our basic forms of knowledge— story and projection.” (5) → The projection of stories, a kind of mechanism, a “mental process” that has other literary expressions.  
 Projections: etymologically related to parable, it is the action/mechanism of parable. → related to prediction 
 
 “The original Greek word—  (parabole), from the verb napapanneiv (paraballeiri)—had a much wider, schematic meaning: the tossing or projecting of one thing along- side another. The Greek word could be used of placing one thing against another, staking one thing to another, even tossing fodder beside a horse, toss- ing dice alongside each other, or turning one's eyes to the side. In these mean- ings, napapanneiv is the equivalent of Latin projicere, from which we get the English "to project" and "projection."” (7) 
 
-Story: a kind of mental activity. You’re always doing this. Parable is a more advanced form of story.  
+- Story: a kind of mental activity. You’re always doing this. Parable is a more advanced form of story.  
 
 → how this fits into the making of image schema? 
 
