@@ -4,11 +4,12 @@ Notes:
 
 The notion of **schema** arises in psychology and cognitive science, and at the same time in narrative and plot. → intersection between the cognitive and narrative/literary aspects of schema. 
 
-Turner, Mark. Chapter I-II of _The Literary Mind_ (1996) - Annotations 
+## # Turner, Mark. Chapter I-II of _The Literary Mind_ (1996) - Annotations 
 
-# Summary of text: Chapter 1 introduces the story of Shahrazad from _One Thousand and One Nights_ (CW: sexual violence, underage) to demonstrate the power of stories as a mental device, highlighting the operations of parables, the etymology of which Turner traces to paraboles, and the act of projection 
+### # Summary of text: 
+Chapter 1 introduces the story of Shahrazad from _One Thousand and One Nights_ (CW: sexual violence, underage) to demonstrate the power of stories as a mental device, highlighting the operations of parables, the etymology of which Turner traces to paraboles, and the act of projection 
 
-# Keywords: 
+### # Keywords: 
 
 - Parable: “The essence of parable is its intricate combining of two of our basic forms of knowledge— story and projection.” (5) → The projection of stories, a kind of mechanism, a “mental process” that has other literary expressions.  
 Projections: etymologically related to parable, it is the action/mechanism of parable. → related to prediction 
