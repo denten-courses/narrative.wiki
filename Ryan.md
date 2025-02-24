@@ -1,4 +1,4 @@
-# Marie-Laure Ryan, _Temporal Paradoxes in Narrative_ (2009)
+# Marie-Laure Ryan, "Temporal Paradoxes in Narrative" (2009)
 
 # Introduction
 Ryan states that time is difficult to define, but it generally involves the following:
