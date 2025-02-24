@@ -16,6 +16,7 @@ Ryan proposes that time involves the following “arrows”
 * Cognitive arrow: the past is an object of knowledge and memory, the future is unknown.
 * Intentional arrow: through intentional action, we seek to steer the future toward a particular course.
 * Chronological arrow: marked by clocks, dates, etc.
+
 We might notice these distinctions seem inspired by the ways different disciplines understand time (biology, physics, psychology, etc.). 
 
 Ryan argues that it would be difficult to imagine a world where all these arrows are inverted. A text trying to do this would be illegible. Therefore narratives tend to reverse some of these arrows, but not others. 
