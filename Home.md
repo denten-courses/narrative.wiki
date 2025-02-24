@@ -16,3 +16,5 @@ Reading List:
 [Piaget](Piaget). Chapter IV "Some Peculiarities of Verbal Understanding in the Child between the Ages of Nine and Eleven" in The Language And Thought Of The Child (1923).
 
 [Turner](Turner), Mark. Chapter 1, "Bedtime with Shahrazad" and Chapter 2, "Human Meaning," pp. 1-25 in _The Literary Mind_. Oxford University Press, 1996. 
+
+[Ryan](Ryan), Marie-Laure. "Temporal Paradoxes in Narrative." Style 43, no. 2 (2009): 142–64.
