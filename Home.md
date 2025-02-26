@@ -18,3 +18,5 @@ Reading List:
 [Turner](Turner), Mark. Chapter 1, "Bedtime with Shahrazad" and Chapter 2, "Human Meaning," pp. 1-25 in _The Literary Mind_. Oxford University Press, 1996. 
 
 [Ryan](Ryan), Marie-Laure. "Temporal Paradoxes in Narrative." Style 43, no. 2 (2009): 142–64.
+
+[Mani](Mani), Inderjeet. The Imagined Moment: Time, Narrative, and Computation. Lincoln: University of Nebraska Press, 2010.
