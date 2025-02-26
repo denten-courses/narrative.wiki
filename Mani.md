@@ -4,9 +4,13 @@ Mani’s first chapter on Timelines introduces a computational model for underst
 A key focus of the chapter is the grounding of time within a narrative. Mani argues that time "floats" if not explicitly anchored, raising questions about whether computational models can and should perform this task. 
 
 As he puts it, “The problem of identity, as we shall see, extends to time itself.” (35) The chapter delineates three types of time in narrative:
+
 Event Time – The actual sequence and duration of events in the story world. (26)
+
 Speech Time (ST) – The order in which events are told (which may not match chronological order or writing time). (25)
+
 Reading Time – Based on visualizing a reader who learns of the narrative timeline after reading a passage (or a book), and sees all the events more or less (subject to the time taken for a visual scan) in the ‘now.’  (29)
+
 
 Mani emphasizes the role of modal relations, defined as “the relations between a person and the objects of thought, such as things remembered, or regretted, believed, known, thought, predicted, and so on.” (34) These relationships contribute to the formation of identity within a narrative by allowing characters (and readers) to assess themselves in relation to past and future possibilities. “The comparison of where one thought one would be with respect to where one finds oneself is part of the business of self-assessment.” (43) Such a self-assessment process broadens the reader’s understanding of a character’s identity.
 
