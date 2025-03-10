@@ -1,24 +1,26 @@
 Radvansky and Zacks (2014). *Event Cognition*.
 
 # Ch. 1. The Importance of Events
-- Provide theoretical framework for event cognition and synthesize available psychological and neuroscience data
+* Provide theoretical framework for event cognition and synthesize available psychological and neuroscience data
 ## What are events?
-    - Psychology and neuroscience: “what happens to… objects and properties” that people perceive (1)  
-    - AI scientist: “basic units of performance and interaction” in which humans and technologies engage (1-2) …   
-    - **The authors define events as:** “‘a segment of time at a given location that is conceived by an observer to have a beginning and an end,’” citing J. M. Zacks & Tversky, 2001 (2) 
-        - **Event cognition** involves processing information, remembering things, and coordinating multiple kinds of processing (visual, auditory, language)     
-            - it does *not* include cognitive phenomena which happen too quickly (e.g., covert shifts of attention) or slowly (e.g., operant conditioning) to encompass events        
+* Psychology and neuroscience: “what happens to… objects and properties” that people perceive (1)  
+* AI scientist: “basic units of performance and interaction” in which humans and technologies engage (1-2) …   
+* ***The authors define events as:*** “‘a segment of time at a given location that is conceived by an observer to have a beginning and an end,’” citing J. M. Zacks & Tversky, 2001 (2) 
+* **Event cognition** involves processing information, remembering things, and coordinating multiple kinds of processing (visual, auditory, language)     
+    * it does *not* include cognitive phenomena which happen too quickly (e.g., covert shifts of attention) or slowly (e.g., operant conditioning) to encompass events    
+    
 ## Historical precursors
-    - **Kant:** synthesizes nativism (knowledge is built into the mind) with empiricism (knowledge comes from experience)
+
+- **Kant:** synthesizes nativism (knowledge is built into the mind) with empiricism (knowledge comes from experience)
         - Argued that knowledge comes from the world, but is structured in terms of innate categories (e.g., space, time, causality)  
         - Hence, for Kant: “Key aspects of our mental representations of events are determined innately” (3)    
-    - **Gestalt psychology:** the organization of the mind influences how people interact with their environments
-        - Key ideas include:
-            - (1) Deal with whole (“molar”) units, operating at the macro level: the whole is different than the sum of their parts; emphasizes relations among elements, rather than parts
-                - In terms of events, relations between elements (e.g., a buyer, seller, good) may define an event type, rather than the identities of these elements    
-            - (2) It is possible to frame theories of qualitative differences quantitatively 
-            - (3) **Functional isomorphism:** some mental representations feature a structural relationship with the entities in the world they represent (5)
-                - E.g., nearby locations on the body map to nearby locations on the sensorimotor cortex (with some distortion)     
+- **Gestalt psychology:** the organization of the mind influences how people interact with their environments
+    - Key ideas include:
+         - (1) Deal with whole (“molar”) units, operating at the macro level: the whole is different than the sum of their parts; emphasizes relations among elements, rather than parts
+             - In terms of events, relations between elements (e.g., a buyer, seller, good) may define an event type, rather than the identities of these elements    
+         - (2) It is possible to frame theories of qualitative differences quantitatively 
+         - (3) **Functional isomorphism:** some mental representations feature a structural relationship with the entities in the world they represent (5)
+            - E.g., nearby locations on the body map to nearby locations on the sensorimotor cortex (with some distortion)     
                     - Sometimes, this can be a functional mapping, rather than an exact replica of the object in the world              
     - **Neobehaviorism:** looks at observable behaviors, but also analyzes mental concepts, such as drives and preferences
         - E.g., ideas of E.C. Tolman:
