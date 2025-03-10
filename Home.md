@@ -20,3 +20,5 @@ Reading List:
 [Ryan](Ryan), Marie-Laure. "Temporal Paradoxes in Narrative." Style 43, no. 2 (2009): 142–64.
 
 [Mani](Mani), Inderjeet. The Imagined Moment: Time, Narrative, and Computation. Lincoln: University of Nebraska Press, 2010.
+
+[Radvansky](Radvansky), Gabriel A., and Zacks, Jeffrey M. (2014). _Event Cognition_.
