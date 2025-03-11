@@ -12,16 +12,16 @@ Radvansky and Zacks (2014). *Event Cognition*.
 ## Historical precursors
 
 - **Kant:** synthesizes nativism (knowledge is built into the mind) with empiricism (knowledge comes from experience)
-        - Argued that knowledge comes from the world, but is structured in terms of innate categories (e.g., space, time, causality)  
-        - Hence, for Kant: “Key aspects of our mental representations of events are determined innately” (3)    
+    - Argued that knowledge comes from the world, but is structured in terms of innate categories (e.g., space, time, causality)  
+    - Hence, for Kant: “Key aspects of our mental representations of events are determined innately” (3)    
 - **Gestalt psychology:** the organization of the mind influences how people interact with their environments
     - Key ideas include:
          - (1) Deal with whole (“molar”) units, operating at the macro level: the whole is different than the sum of their parts; emphasizes relations among elements, rather than parts
              - In terms of events, relations between elements (e.g., a buyer, seller, good) may define an event type, rather than the identities of these elements    
          - (2) It is possible to frame theories of qualitative differences quantitatively 
          - (3) **Functional isomorphism:** some mental representations feature a structural relationship with the entities in the world they represent (5)
-            - E.g., nearby locations on the body map to nearby locations on the sensorimotor cortex (with some distortion)     
-                    - Sometimes, this can be a functional mapping, rather than an exact replica of the object in the world              
+             - E.g., nearby locations on the body map to nearby locations on the sensorimotor cortex (with some distortion)     
+                 - Sometimes, this can be a functional mapping, rather than an exact replica of the object in the world              
 - **Neobehaviorism:** looks at observable behaviors, but also analyzes mental concepts, such as drives and preferences
      - E.g., ideas of E.C. Tolman:
          - (1) Molar behaviors are the appropriate level of analysis  
@@ -37,7 +37,7 @@ Radvansky and Zacks (2014). *Event Cognition*.
      - **Actions:** involve intentions
         - **Basic action:** “those that intentional actors perform that are uncaused by other actions” (citing Danto 1963) (8)
              - Implies a hierarchy of actions (by cause)     
-             - Goldman: basic actions can also be related to higher-levle actions by *convention* rather than cause     
+             - Goldman: basic actions can also be related to higher-level actions by *convention* rather than cause     
      - Davidson (2001): we can explain event talk *without* arguing that diverse metaphysical accounts of events ultimately refer to distinct events (i.e., instead, they can refer to the same event) (8-9)
      - Barwise and Perry (1983): **propose that key elements of structures of events are *imposed* by people**
          - *but*, people conceive of events largely uniformly 
@@ -83,11 +83,11 @@ Radvansky and Zacks (2014). *Event Cognition*.
     - To develop appropriate predictions -- that fit the rapidly changing events with which they are presented -- readers and listeners must **segment language into events**, so they can update their current event models (60) 
 ## Segmentation during comprehension
 - Amidst change, people segment a stream of action into **events** and update their understanding accordingly 
-        - we need to remove old, irrelevant information from our new event model and keep relevant information
+    - we need to remove old, irrelevant information from our new event model and keep relevant information
 - In the **Event Horizon Model**, people segment language into events because changes in situation tend to produce prediction errors
-        - when these errors occur, people update their models 
-            - **changes in causes, space, time, characters, objects and goals** are associated with increases in segmentation (61)
-            - the more changes, the more likely a clause was considered an event boundary                          
+    - when these errors occur, people update their models 
+        - **changes in causes, space, time, characters, objects and goals** are associated with increases in segmentation (61)
+        - the more changes, the more likely a clause was considered an event boundary                          
 ## Signatures of segmentation
 - Readers slow down when they encounter changes; they also increase some neural processes
 - **Readers segment at causal changes**
@@ -113,8 +113,8 @@ Radvansky and Zacks (2014). *Event Cognition*.
 - How do people construct event models from language?
     - **Key point:** Unless there’s an event break, people seek to integrate new information into their current event model (69-70)
     - **Integration:** people must integrate information that is provided to them sequentially (via language)
-    - In **continuous descriptions**, new information is easily mapped onto the prior model
-    - In **discontinuous descriptions**, information is presented such that it is difficult to map onto a prior model     
+        - In **continuous descriptions**, new information is easily mapped onto the prior model
+        - In **discontinuous descriptions**, information is presented such that it is difficult to map onto a prior model     
     - **Perspective**: Event models are **embodied**, such that they “convey a particular perspective on the described events,” but the models may have some qualities that are independent of perspective
         - People may organize representations around key landmarks (when presented with spatial information)   
     - **Entity properties:** people can infer the narrator’s state (e.g., uncomfortable) based on the properties of environmental entities (e.g., sticky air)
