@@ -91,22 +91,22 @@ Radvansky and Zacks (2014). *Event Cognition*.
 ## Signatures of segmentation
 - Readers slow down when they encounter changes; they also increase some neural processes
 - **Readers segment at causal changes**
-        - i.e., at breaks in the causal chain of the narrative
-        - Readers also slow down when they encounter a sentence that seems to contradict the causal implications of a previous sentence       
-        - these changes are limited if a text (or one’s reasons for reading it) do *not* require deep comprehension   
+    - i.e., at breaks in the causal chain of the narrative
+    - Readers also slow down when they encounter a sentence that seems to contradict the causal implications of a previous sentence       
+    - these changes are limited if a text (or one’s reasons for reading it) do *not* require deep comprehension   
 - **Readers segment at time changes**: e.g., time jumps
 - **Readers segment at spatial changes:** but, some research finds a decrease or *no* effect of spatial changes on reading; possibly, readers do not seek to construct detailed models of the described situation
 - **Readers segment at new entities:** e.g., the entry of a new entity or character into the story; people may experience a time penalty when they also read about the same entity, but the entity’s name is repeated again (vs. a pronoun) -- i.e., a token already exists in one’s model, creating a conflict
 - **Cumulative effects of multiple changes:**
-        - Do these increase the amount of new information incorporated into a reader’s working model?
-        - Or do these cause the reader to abandon the model and create a new model?
-        - Curiel and Radvansky (2010): increases in reading time when there is a shift in character or location, and a larger increase when both shifts occur
+    - Do these increase the amount of new information incorporated into a reader’s working model?
+    - Or do these cause the reader to abandon the model and create a new model?
+    - Curiel and Radvansky (2010): increases in reading time when there is a shift in character or location, and a larger increase when both shifts occur
 - Hence, “different event dimensions may be updated separately from one another during language comprehension” (66), but the dimensions cumulatively [increase the likelihood] of updating or replacing a working model
             
 ## Accessing information from the working model and previous event models
 - When we move from one event model to the other, we may be less able to access information that is no longer part of the current working model (67)
-        - Decline in availability (to memory)
-            - However, in one study, people are only likelier to recall more spatially close information when the protagonist is included in a relevant room
+    - Decline in availability (to memory)
+        - However, in one study, people are only likelier to recall more spatially close information when the protagonist is included in a relevant room
             - without the protagonist, people may rely on a generalized mental map, rather than event models (69)
             - In another study (Rinck et al. 1997), reading time correlated with the *number* of intervening locations, rather than spatial or metric distance        
 ## Constructing event models
@@ -121,8 +121,8 @@ Radvansky and Zacks (2014). *Event Cognition*.
         - “Effects of inferred entity properties were larger for main characters than for minor characters” (72)      
 ## Relations within and among event models
 - **Time**
-        - **Verb aspect** can convey information about the duration and placement of activities (72-3) (both their time and their spatiotemporal placement)
-            - Information about the event is less available when the verb aspect suggests that the event has been *completed*, versus when it is ongoing (73)   
+    - **Verb aspect** can convey information about the duration and placement of activities (72-3) (both their time and their spatiotemporal placement)
+        - Information about the event is less available when the verb aspect suggests that the event has been *completed*, versus when it is ongoing (73)   
 - **Space**
         - Event models are more likely to capture spatial relations if there is an actual or potential interaction among objects (73)  
 - **Goals**
