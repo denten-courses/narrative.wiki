@@ -58,13 +58,13 @@ The narrator is not an "individual in reality", but a functional bit in the narr
 > “All three conceptions are inadequate in that they seem to consider the narrator and the characters as real, ‘living’ persons.” (p. 261)
 He argues that the narrator should be seen as a product of narrative grammar, and that the narrative process must be embedded in the overall structural analysis, rather than with additional authorial intent.
 7. The System of Narrative
-“Language proper can be defined by the concurrence of two fundamental processes” (266).
-“The process of articulation (also segmentation), which produces units” (ibid.) corresponds to Benveniste’s form.
-“...the process of integration, which collects these units into units of a higher rank (constitutes the meaning).”
-Distortion and expansion
-Mimesis and meaning
-“Thus the claim that "realism" is the prime motivation of narrative must be largely discounted… The function of narrative is not to "represent"; it is to put together a scene which still retains a certain enigmatic character for the reader, but does not belong to the mimetic order in any way. The "reality" of a sequence does not lie in the "natural" order of actions that make it up, but in the logic that is unfolded, exposed, and finally confirmed, in the midst of the sequence.” 271
-Narrative is intended to be ‘discovered’ through language, not imitate real-life sequences. So sequence =/= real-life temporal logic. The “structural limping” (270) of a literary narrative is not apparent everywhere
+> “Language proper can be defined by the concurrence of two fundamental processes” (266).
+> “The process of articulation (also segmentation), which produces units” (ibid.) corresponds to Benveniste’s form.
+> “...the process of integration, which collects these units into units of a higher rank (constitutes the meaning).”
+> Distortion and expansion
+> Mimesis and meaning
+> “Thus the claim that "realism" is the prime motivation of narrative must be largely discounted… The function of narrative is not to "represent"; it is to put together a scene which still retains a certain enigmatic character for the reader, but does not belong to the mimetic order in any way. The "reality" of a sequence does not lie in the "natural" order of actions that make it up, but in the logic that is unfolded, exposed, and finally confirmed, in the midst of the sequence.” 271
+> Narrative is intended to be ‘discovered’ through language, not imitate real-life sequences. So sequence =/= real-life temporal logic. The “structural limping” (270) of a literary narrative is not apparent everywhere
 
 
 
