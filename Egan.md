@@ -22,15 +22,15 @@ Introduction
 
 Part 1:Introduce analogies that explain the basic differences and raise research questions
 * Model 1.    Sentence : Syntax  ::  Story : Plot\
-A sentence is a set of morphemes selected according to some elementary sentential logic, and syntax further refines these for maximum semantic effect. Syntax, of course, is the elementary sentential logic. By analogy, plot would be seen as the elementary law of narrative logic.
+  A sentence is a set of morphemes selected according to some elementary sentential logic, and syntax further refines these for maximum semantic effect. Syntax, of course, is the elementary sentential logic. By analogy, plot would be seen as the elementary law of narrative logic.
 * 2 basic questions of the article: 
- * What are the units plots organize? 
- * What kind of meaning is created by stories? In addition, this preliminary distinction between 'plot' and 'story' will be elaborated.
+  * What are the units plots organize? 
+  * What kind of meaning is created by stories? In addition, this preliminary distinction between 'plot' and 'story' will be elaborated.
 
 
 Part 2: Introduce PLOT Model and Affective Effect
 * The risk of identify plot in narrative:
- * The sheer multiplicity of narrative forms, the infinite degrees of particularity in describing incidents and characters, the vast variety of isolable bits and pieces that make up even the simplest narrative, the complexity of relationships to “reality”
+  * The sheer multiplicity of narrative forms, the infinite degrees of particularity in describing incidents and characters, the vast variety of isolable bits and pieces that make up even the simplest narrative, the complexity of relationships to “reality”
   * Complexity, diversity, connection with reality and various possible forms.
   * the mistake of the former: not isolated; other limitations.
 * Model 2.   Morpheme : Syntax  ::  Event : Plot\
