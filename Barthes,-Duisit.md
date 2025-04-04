@@ -27,23 +27,23 @@ He also distinguishes between two kinds of relationships:
   This biaxial analysis of "horizontal + vertical" gives the narrative a dual structure of "linear development" and "hierarchical nesting" at the same time (see discussion of "dystaxy" in p. 270)
 3.  Function
 * All narrative elements are functional, and these functions can be subdivided into: cardinal functions, catalyses, indices, informants.
-  The basic unit of a narrative is a "functional unit," which falls into two broad categories:
-    “We must...provide, at the outset, two broad classes of functions, distributional on the one hand, integrative on the other.” (p. 247)
-    Distributional functions: Propp-style function that progresses the story in a logical order, including:
+  * The basic unit of a narrative is a "functional unit," which falls into two broad categories:
+    * “We must...provide, at the outset, two broad classes of functions, distributional on the one hand, integrative on the other.” (p. 247)
+    * Distributional functions: Propp-style function that progresses the story in a logical order, including:
     * Nuclei: the action to which it refers opens an alternative directly affecting the continuation of the story, both consecutive and consequential
     * Catalyse: subsidiary consecutive units that cluster around one nucleus or another without modifying their alternative nature 
-  Integrative functions: 
-    The index and information unit is responsible for building atmosphere and authenticity.
-    Indices: atmosphere, character, state of mind
-    Informants: Explicit descriptions of space, time, identity, etc
-  Three parallel models of logic regulate the function:Bremond, reconstruct syntax of the  human behavior as exemplified in narrative;Levi-strauss, Greimas, to identify paradigmatic oppositions and project it onto syntagmatic narrative according to poetic principle;Todorov, analysis on actions
-  These functional units form the "grammatical foundation" of the narrative, with Nuclei building the structural backbone and Catalyses, Indices, and Informants filling in the details, providing rhythm, atmosphere, and realism.
+  * Integrative functions: 
+    * The index and information unit is responsible for building atmosphere and authenticity.
+    * Indices: atmosphere, character, state of mind
+    * Informants: Explicit descriptions of space, time, identity, etc
+  * Three parallel models of logic regulate the function:Bremond, reconstruct syntax of the  human behavior as exemplified in narrative;Levi-strauss, Greimas, to identify paradigmatic oppositions and project it onto syntagmatic narrative according to poetic principle;Todorov, analysis on actions
+  * These functional units form the "grammatical foundation" of the narrative, with Nuclei building the structural backbone and Catalyses, Indices, and Informants filling in the details, providing rhythm, atmosphere, and realism.
 * Barthes further states that the grammatical combination between units constitutes the syntagm (syntactic chain) of the narrative, and proposes: sequence
 4. Sequence
 * A linked logical string of nuclei, nameable, a potentially incomplete logical unit rooted in the context 
-  “A sequence is a logical string of nuclei, linked together by a solidarity relation…” (p. 254)
+  * “A sequence is a logical string of nuclei, linked together by a solidarity relation…” (p. 254)
 * Sequences are the smallest building blocks, and each sequence can be either self-defined or nested into a larger structure.
-  This section sees the narrative as a number of nested structures, each with a logical beginning and end like a grammatical unit. 
+  * This section sees the narrative as a number of nested structures, each with a logical beginning and end like a grammatical unit. 
   This structure supports the "nesting", "echoing", and "counterpoint" between different levels, and ultimately forms the basic mechanism for human understanding and production of narratives.
 5. Actions and Character Structure
 * Roles are not "people", but "actants" in action, placeholders for a class of semantic axes.
@@ -52,10 +52,10 @@ He also distinguishes between two kinds of relationships:
   * subject/object
   * giver/receiver
   * helper/opponent
-    This structured "action participant" analysis no longer relies on psychological depictions, but emphasizes the functional participation of the characters in the narrative. He points out that even the concept of a "protagonist" needs to be reunderstood as an actant who "assumes a specific logical place in the grammatical structure", rather than as a "real person" in the story.
+    * This structured "action participant" analysis no longer relies on psychological depictions, but emphasizes the functional participation of the characters in the narrative. He points out that even the concept of a "protagonist" needs to be reunderstood as an actant who "assumes a specific logical place in the grammatical structure", rather than as a "real person" in the story.
 6. Narration
 * The narrator is not an "individual in reality", but a functional bit in the narrative structure. Barthes rejects three traditional narrator models:
-  “All three conceptions are inadequate in that they seem to consider the narrator and the characters as real, ‘living’ persons.” (p. 261)
+  * “All three conceptions are inadequate in that they seem to consider the narrator and the characters as real, ‘living’ persons.” (p. 261)
 * He argues that the narrator should be seen as a product of narrative grammar, and that the narrative process must be embedded in the overall structural analysis, rather than with additional authorial intent.
 7. The System of Narrative
 * “Language proper can be defined by the concurrence of two fundamental processes” (266).
