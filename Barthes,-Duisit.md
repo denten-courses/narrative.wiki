@@ -1,6 +1,6 @@
 Roland Barthes and Lionel Duisit. “An Introduction to the Analysis of Narrative.” New Literary History 6, no. 2 (1975): 237–72.
 
-** Keyword bank:**
+**Keyword bank**
 * Narrative
 * Structure
 * Function
@@ -9,7 +9,7 @@ Roland Barthes and Lionel Duisit. “An Introduction to the Analysis of Narrativ
 * Discourse
 * Levels of meaning
 
-** Going through the article**
+**Article Breakdown**
 1. Introduction and Theoretical Motivation
 * Narrative is a universal practice across cultures, histories, and media, and its universality does not mean that it cannot be analyzed, but rather calls for a structural theory. Although linguistics stops at sentences, narrative combines sentences into new structural units through "narrative discourse".
 * Starting from the universality of narrative, the author rejects the idea of narrative as an untheorizable object, and calls for the establishment of a structural analytical tool similar to linguistics, thus transcending the myth of individual creative genius.
