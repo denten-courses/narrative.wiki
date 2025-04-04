@@ -7,9 +7,13 @@ Keywords:
 
 Reading List:
 
+[Barthes, Duisit](Barthes,-Duisit), Roland Barthes and Lionel Duisit. “An Introduction to the Analysis of Narrative.” New Literary History 6, no. 2 (1975): 237–72
+
 [Genette](Genette), Gerard, and Jonathan Culler. "Order" in Narrative Discourse: An Essay in Method. Cornell University Press, 1983.
 
 [Brooks](Brooks), Peter."Repetition, Repression, and Return: Great Expectations and the Study of Plot" in New Literary History, Vol. 11, No. 3, On Narrative and Narratives: II (Spring, 1980), pp. 503-526
+
+[Egan](Egan), Egan, Kieran. “What Is a Plot?” New Literary History, vol. 9, no. 3, 1978, pp. 455–73.
 
 [Booth](Booth). Chapter 1, "Telling and Showing" and Chapter VI, "Types of Narration" from The Rhetoric of Fiction (1961) by Wayne C. Booth.
 
