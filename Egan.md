@@ -1,3 +1,7 @@
+Egan, Kieran. “[What Is a Plot?](https://www.jstor.org/stable/468450)” New Literary History, vol. 9, no. 3, 1978, pp. 455–73.
+
+
+
 **Keyword bank**
 * plot: outline of events, scenario, articulation of skeleton of narrative, main incidents; arrangement of incidents, relationship among incidents(each or the whole)----the pattern or geometry of the incidents`
 * event
@@ -8,7 +12,7 @@
 * affective causality
 * infiguration
 
-**Breakdown**
+**Article Breakdown**
 
 Introduction
 * plot is the secondarily a property of narrative and arrangement of things
