@@ -113,3 +113,27 @@ Part 5
     * News is not a story and cannot determine affective response, but different readers will have different emotions when reading the details of the story, and these emotions are caused by the inherent story in the context, so the reporter "plans the narrative"
     * The reporter uses reasons to justify his narrative and tries to persuade readers to take certain specific actions (what he hopes others can take), so the reporter uses arguments to organize his narrative.
 * The narrative is varied and cleverly constructed allowing for a rich mix, drawing on the special contributions of many forms.
+
+
+Part 6
+* Core question: If plot is so pervasive a determining force in a story, how do we account for character and action? What is their relationship to “plot”?(467)
+  * To answer it:
+    * Model 16.   Character : Story  ::  Noun : Sentence
+    * Model 17.   Action : Story  ::  Verb : Sentence;  and so
+    * Model 18.   Character+ Action : Plot  ::  Noun+Verb : Syntax
+
+
+Part 7
+* Content/theme classification: 
+    * Classify based on "what the story is about", but this method often confuses "plot" with "story", and the classification criteria are vague, overlapping, and have no analytical significance
+* Emotional effect classification (recommended): 
+    * Classify according to the reader's emotions evoked by the story (such as tragedy evokes fear and pity), and examine the mechanism by which these emotions are realized.
+* Plot classification should not only look at what emotions it evokes, but also look at what type of events and causal mechanisms it uses to achieve these emotions.
+
+
+Conclusion
+* Plot is not a "way of expressing the content of a story", but a basic mechanism for generating stories and constructing emotional responses;
+* "Events" do not exist naturally, they must be organized by plots to become analyzable units;
+* "Plot", like "syntax", is our mental rule for constructing meaning;
+* Plot is a structural tool for cognitive experience, which helps us organize the disorganized materials in life experience into "stories" with emotional meaning;
+* Therefore, "plot" is not just a tool for artistic creation, it is also our way of understanding history, life and reality.
