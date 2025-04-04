@@ -24,22 +24,22 @@ Part 1:Introduce analogies that explain the basic differences and raise research
 * Model 1.    Sentence : Syntax  ::  Story : Plot
 > A sentence is a set of morphemes selected according to some elementary sentential logic, and syntax further refines these for maximum semantic effect. Syntax, of course, is the elementary sentential logic. By analogy, plot would be seen as the elementary law of narrative logic.
 * 2 basic questions of the article: 
-> (1) What are the units plots organize? 
-> (2) What kind of meaning is created by stories? In addition, this preliminary distinction between 'plot' and 'story' will be elaborated.
+> * What are the units plots organize? 
+> * What kind of meaning is created by stories? In addition, this preliminary distinction between 'plot' and 'story' will be elaborated.
 
 
 Part 2: Introduce PLOT Model and Affective Effect
 * The risk of identify plot in narrative:
-> The sheer multiplicity of narrative forms, the infinite degrees of particularity in describing incidents and characters, the vast variety of isolable bits and pieces that make up even the simplest narrative, the complexity of relationships to “reality”
-> Complexity, diversity, connection with reality and various possible forms.
-> the mistake of the former: not isolated; other limitations.
-* Model 2.   Morpheme : Syntax  ::  Event : Plot
-> question: what kind of meaning does larger unit express?
-> example: he shot Tom. As long as we remain unsure how to feel about the event, we know we have not reached the completion of the larger unit.
+> * The sheer multiplicity of narrative forms, the infinite degrees of particularity in describing incidents and characters, the vast variety of isolable bits and pieces that make up even the simplest narrative, the complexity of relationships to “reality”
+> * Complexity, diversity, connection with reality and various possible forms.
+> * the mistake of the former: not isolated; other limitations.
+* Model 2.   Morpheme : Syntax  ::  Event : Plot\
+* question: what kind of meaning does larger unit express?\
+* example: he shot Tom. As long as we remain unsure how to feel about the event, we know we have not reached the completion of the larger unit.
 * Affective Meaning
 the meaning of the larger unit, who is responsible for orienting or determining our affective response to the events that compose it.
 * story: The larger unit within which it is possible to fix the meaning of events in this way is the story.
-* * care about meanings of the elements: Lexical, semantic, affective meaning
+care about meanings of the elements: Lexical, semantic, affective meaning
 -Lexical: knowing what word means what
 -Semantic: knowing what the sentence means in the environment
 -Affective meaning: understanding the beat of the emotions
