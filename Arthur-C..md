@@ -1,1 +1,0 @@
-Danto, [Arthur C.](https://github.com/denten-courses/narrative/wiki/Arthur-C) “Narrative Sentences.” History and Theory 2, no. 2 (1962): 146–79.
