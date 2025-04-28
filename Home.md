@@ -5,6 +5,8 @@ Keywords:
 - [Event](Event)
 - [Plot](Plot)
 
+Recent Work in Narratology:
+
 Reading List:
 
 [Barthes, Duisit](Barthes,-Duisit), Roland Barthes and Lionel Duisit. “An Introduction to the Analysis of Narrative.” New Literary History 6, no. 2 (1975): 237–72
