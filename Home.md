@@ -7,6 +7,8 @@ Keywords:
 
 Recent Work in Narratology:
 
+(Julia) Murphy, Terence Patrick. "Truths Universally Acknowledged: Memorable Opening Sentences in the Novel." Style 58, no. 4 (2024): 478-499. https://muse.jhu.edu/article/956266.
+
 Reading List:
 
 [Barthes, Duisit](Barthes,-Duisit), Roland Barthes and Lionel Duisit. “An Introduction to the Analysis of Narrative.” New Literary History 6, no. 2 (1975): 237–72
