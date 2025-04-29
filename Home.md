@@ -11,6 +11,8 @@ Recent Work in Narratology:
 
 (Sam) Prince, Gerald. “Towards a Humorish Dictionary of Narratology.” DIEGESIS 7, no. 2 (December 12, 2018). https://www.diegesis.uni-wuppertal.de/index.php/diegesis/article/view/308.
 
+(Jiaqi)  Perovic, Sanja. "No Future or Still in Year One? Revisionist versus Lyricist Approaches to the French Revolution." Poetics Today (2016) 37 (2): 249–268. https://read.dukeupress.edu/poetics-today/article/37/2/249/21186/No-Future-or-Still-in-Year-One-Revisionist-versus
+
 
 Reading List:
 
