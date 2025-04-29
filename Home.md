@@ -9,6 +9,9 @@ Recent Work in Narratology:
 
 (Julia) Murphy, Terence Patrick. "Truths Universally Acknowledged: Memorable Opening Sentences in the Novel." Style 58, no. 4 (2024): 478-499. https://muse.jhu.edu/article/956266.
 
+(Sam) Prince, Gerald. “Towards a Humorish Dictionary of Narratology.” DIEGESIS 7, no. 2 (December 12, 2018). https://www.diegesis.uni-wuppertal.de/index.php/diegesis/article/view/308.
+
+
 Reading List:
 
 [Barthes, Duisit](Barthes,-Duisit), Roland Barthes and Lionel Duisit. “An Introduction to the Analysis of Narrative.” New Literary History 6, no. 2 (1975): 237–72
