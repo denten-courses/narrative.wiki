@@ -7,6 +7,8 @@ Keywords:
 
 Recent Work in Narratology:
 
+(Jimmy) Fludernik, Monika. "Descriptive Lists and List Descriptions." Style, vol. 50 no. 3, 2016, p. 309-326. Project MUSE, https://dx.doi.org/10.1353/sty.2016.0011.
+
 (Julia) Murphy, Terence Patrick. "Truths Universally Acknowledged: Memorable Opening Sentences in the Novel." Style 58, no. 4 (2024): 478-499. https://muse.jhu.edu/article/956266.
 
 (Sam) Prince, Gerald. “Towards a Humorish Dictionary of Narratology.” DIEGESIS 7, no. 2 (December 12, 2018). https://www.diegesis.uni-wuppertal.de/index.php/diegesis/article/view/308.
