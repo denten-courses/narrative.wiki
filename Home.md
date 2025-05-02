@@ -6,6 +6,7 @@ Keywords:
 - [Plot](Plot)
 
 Recent Work in Narratology:
+(Ton-Nu) Fuchs, Anne. "On Futures And Endings: Narratological Reflections On Contemporary Forms Of Crises." _History and Theory_, vol. 62 Issue 3, p. 337-355. Wiley Blackwell Journals, https://onlinelibrary-wiley-com.ezproxy.cul.columbia.edu/doi/10.1111/hith.12310. 
 
 (Jimmy) Fludernik, Monika. "Descriptive Lists and List Descriptions." Style, vol. 50 no. 3, 2016, p. 309-326. Project MUSE, https://dx.doi.org/10.1353/sty.2016.0011.
 
