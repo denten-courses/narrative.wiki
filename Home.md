@@ -17,6 +17,8 @@ Recent Work in Narratology:
 
 (Alexia(Yu)  Alexander, J. C. (2013). The Fate of the Dramatic in Modern Society: Social Theory and the Theatrical Avant-Garde. Theory, Culture & Society, 31(1), 3-24. https://doi-org.ezproxy.cul.columbia.edu/10.1177/0263276413506019 (Original work published 2014)
 
+Sidorkina, Maria. “You're Soviet Trash!—You're a Liberass!': The Political Life of Social Slurs.” Journal of Linguistic Anthropology, Early View, February 27, 2025 https://doi.org/10.1111/jola.70001 
+
 
 Reading List:
 
