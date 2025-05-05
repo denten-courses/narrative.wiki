@@ -17,6 +17,8 @@ Recent Work in Narratology:
 
 (Julia) Murphy, Terence Patrick. "Truths Universally Acknowledged: Memorable Opening Sentences in the Novel." Style 58, no. 4 (2024): 478-499. https://muse.jhu.edu/article/956266.
 
+(Patrick) Piper, Andrew and Sunyam Bagga. "Toward a Data-Driven Theory of Narrativity." New Literary History, vol. 54 no. 1, 2022, p. 879-901. Project MUSE, https://dx.doi.org/10.1353/nlh.2022.a898332.
+
 (Sam) Prince, Gerald. “Towards a Humorish Dictionary of Narratology.” DIEGESIS 7, no. 2 (December 12, 2018). https://www.diegesis.uni-wuppertal.de/index.php/diegesis/article/view/308.
 
 (Jiaqi)  Perovic, Sanja. "No Future or Still in Year One? Revisionist versus Lyricist Approaches to the French Revolution." Poetics Today (2016) 37 (2): 249–268. https://read.dukeupress.edu/poetics-today/article/37/2/249/21186/No-Future-or-Still-in-Year-One-Revisionist-versus. 
