@@ -7,6 +7,8 @@ Keywords:
 
 Recent Work in Narratology:
 
+(Zhengyuan) O'Krent, Michael. "Gaming Sinographs beyond the Ludic: _Word Game_ and the Digital Sinophone." _Prism: Theory and Modern Chinese Literature_, vol. 20, issue. 2, 2023, pp. 367-394.
+
 (Quynh) Packard, Stephan. "Closing the Open Signification: Forms of Transmedial Storyworlds and Chronotopoi in Comics." Storyworlds: A Journal of Narrative Studies, vol. 7 no. 2, 2015, p. 55-74. Project MUSE, https://dx.doi.org/10.5250/storyworlds.7.2.0055.
 
 (Ton-Nu) Fuchs, Anne. "On Futures And Endings: Narratological Reflections On Contemporary Forms Of Crises." _History and Theory_, vol. 62 Issue 3, p. 337-355. Wiley Blackwell Journals, https://onlinelibrary-wiley-com.ezproxy.cul.columbia.edu/doi/10.1111/hith.12310. 
