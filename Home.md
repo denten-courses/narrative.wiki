@@ -27,6 +27,8 @@ Recent Work in Narratology:
 
 (Avra) Nelson, L. K. (2021). Leveraging the alignment between machine learning and intersectionality: Using word embeddings to measure intersectional experiences of the nineteenth century US South. _Poetics_, 88, 101539.
 
+(Cody) Conrad, JoAnn (2015). "Consuming Subjects: Making Sense of Post–World War II Westerns," _Narrative Culture_: Vol. 2, iss. 1,  https://digitalcommons.wayne.edu/narrative/vol2/iss1/5
+
 Sidorkina, Maria. “You're Soviet Trash!—You're a Liberass!': The Political Life of Social Slurs.” Journal of Linguistic Anthropology, Early View, February 27, 2025 https://doi.org/10.1111/jola.70001 
 
 
