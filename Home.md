@@ -4,6 +4,7 @@ Keywords:
 
 - [Event](Event)
 - [Plot](Plot)
+- [Seriality in Architecture](Seriality in Architecture)
 
 Recent Work in Narratology:
 
