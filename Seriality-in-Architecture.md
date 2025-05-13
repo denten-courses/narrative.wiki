@@ -1,4 +1,4 @@
-# ### ## Seriality in Architecture
+# Seriality in Architecture
 
 In architecture, I propose that seriality could prove fertile ground for theorizing the spatial, formal, and experiential organization of elements into sequences whose meaning might be derived through repetition, variation, and temporal unfolding. This is not a novel approach, I must admit. Seriality in architectural theory is perhaps most famously encountered in Gordon Cullen’s 1961 book, Townscape (See Conceptual Adaptation for discussion). Borrowing further from narrative theory, however–where the term broadly denotes the episodic and/or fragmented but sequentially continuous structure of storytelling–seriality can frame built environments and architectures as legible patterns narrativizing that are imposed upon the environment, encountered incrementally over time. 
 
@@ -39,21 +39,39 @@ Seriality in architecture is far from a neutral aesthetic strategy. Like narrati
 
 ### Bibliography
 Allen, Stan. Points + Lines: Diagrams and Projects for the City. Princeton Architectural Press, 1999.
+
 Benjamin, Walter. The Arcades Project. Translated by Howard Eiland and Kevin McLaughlin. Belknap Press, 1999.
+
 Bremner, G.A. Imperial Gothic and High Anglican Culture in the British Empire 1840-1870. London: Paul Mellon Center for Studies in British Art, 2013.
+
 Coleman, Alice. Utopia on Trial: Vision and Reality in Planned Housing. London: H. Shipman, 1985.
+
 Cullen, Gordon. Townscape. London: Architectural Press, 1961.
+
 Easterling, Keller. Extrastatecraft: The Power of Infrastructure Space. Verso, 2014.
+
 Evans, Robin. “Figures, Doors and Passages.” In Translations from Drawing to Building and Other Essays, 55–92. MIT Press, 1997.
+
 Foucault, Michel. Discipline and Punish: The Birth of the Prison. Translated by Alan Sheridan. Vintage Books, 1995.
+
 Gropius, Walter. “Programme of the Staatliches Bahaus in Weimar [1919].” In Programs and Manifestoes on 20th Century Architecture, by Ulrich Conrads, 49–53. translated by Michael Bullock. Cambridge, MA: MIT Press, 1970.
+
 Hayward, Jennifer. “Serial Fiction.” In The Cambridge Companion to Narrative Theory, edited by Matthew Garrett. Cambridge University Press, 2018.
+
 Kafka, Franz. The Trial. Translated by Breon Mitchell. New York: Schocken Books, 1998.
+
 Katz, Irit. “Mobile Colonial Architecture: Facilitating Settler Colonialism’s Expansions, Expulsions, Resistance, and Decolonisation.” Mobilities 17, no. 2 (March 4, 2022): 213–37.
+
 Koolhaas, Rem. The Generic City. In SMLXL, edited by Rem Koolhaas and Bruce Mau, 1238–1371. Monacelli Press, 1995.
+
 Labrouste, Henri. “Les temples de Paestum: Restauration exécutée en 1829 par Henri Labrouste, Restaurations des monuments antiques par les architextes de l’Académie de France à Rome.” Archivision, 1877.
+
 Mauss, Marcel, and Nathan Schlanger. “Techniques of the Body [1935].” In Techniques, Technology and Civilisation, 77–95. New York: Durkheim Press/Berghahn Books, 2006.
+
 Mittell, Jason. “Operational Seriality and the Operation of Seriality.” In The Edinburgh Companion to Contemporary Narrative Theories. Edinburgh University Press, 2022. 
+
 Ockman, Joan. “Toward a Theory of Normative Architecture.” In Architecture of Everyday, edited by Steven Harris and Deborah Berke, 122–52. New York: Princeton Architectural Press, 1997.
+
 Rossi, Aldo. The Architecture of the City. Translated by Diane Ghirardo and Joan Ockman. MIT Press, 1982.
+
 Tschumi, Bernard. Event-Cities. MIT Press, 1994.
