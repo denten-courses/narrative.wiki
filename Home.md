@@ -6,6 +6,7 @@ Keywords:
 - [Plot](Plot)
 - [Pain Narrative](Pain-narrative)
 - [Seriality (in Architecture)](https://github.com/denten-courses/narrative/wiki/Seriality-in-Architecture#seriality-in-architecture)
+- [First Person](https://github.com/denten-courses/narrative/wiki/First-Person-Narrative)
 
 Recent Work in Narratology:
 
