@@ -1,9 +1,14 @@
-Pain Narrative  
-1. Definition  
-Pain narrative refers to the individual’s construction of pain in physical phenomena or emotional experiences into a meaning system that can be understood, communicated, remembered, and shared through the form of narration.\
-It is not a direct record of painful events, but a social discursive practice, the core of which is to give pain ‘structure’, ‘origin’, ‘development’ and ‘ending’, so that it can be transformed from a chaotic, speechless and fragmented experience into a form that can be embedded in the self-story and cultural context. \
+# Pain Narrative  
+
+## 1. Definition  
+
+Pain narrative refers to the individual’s construction of pain in physical phenomena or emotional experiences into a meaning system that can be understood, communicated, remembered, and shared through the form of narration.
+
+It is not a direct record of painful events, but a social discursive practice, the core of which is to give pain ‘structure’, ‘origin’, ‘development’ and ‘ending’, so that it can be transformed from a chaotic, speechless and fragmented experience into a form that can be embedded in the self-story and cultural context. 
+
 Hydén (1997) argues that the narrative of distress organizes symptoms, constructs the course of the disease, and provides an explanatory framework for suffering, so that individual experiences can be culturally absorbed and socially understood (Hyden 1997).\
 In this sense, the pain narrative is not the same as a medical diagnosis or the entirety of life writing, but rather a more structural and social process of transformation, focusing on how painful experiences can become shareable forms of meaning.  
+
 2. Explication  
 The basic mechanism of the pain narrative lies in the ‘meaning-making’ of the painful experience. This narrative is not only a mode of expression, but also a mode of action for organizing cognition and constructing identity. In his classic book, The Body in Pain, Scarry (1985) argues that severe physical pain has the power to ‘disrupt language’, making it impossible to describe one’s own state, thus falling into a disintegration of communication and empathy (Scarry 1985). However, it is precisely in this tension between silence and the unspeakable that the practice of pain narrative comes into being—it is an attempt to reconstruct the narrative of the unspeakable.\
 Arthur Frank (1995) further argues that the way patients recount their pain constitutes an important part of their self-reconstruction. He divides the narrative of illness into a restitution narrative, a chaos narrative, and a quest narrative. (Frank 1995).\
