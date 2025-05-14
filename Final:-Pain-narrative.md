@@ -6,7 +6,8 @@ Pain narrative refers to the individual’s construction of pain in physical phe
 
 It is not a direct record of painful events, but a social discursive practice, the core of which is to give pain ‘structure’, ‘origin’, ‘development’ and ‘ending’, so that it can be transformed from a chaotic, speechless and fragmented experience into a form that can be embedded in the self-story and cultural context. 
 
-Hydén (1997) argues that the narrative of distress organizes symptoms, constructs the course of the disease, and provides an explanatory framework for suffering, so that individual experiences can be culturally absorbed and socially understood (Hyden 1997).\
+Hydén (1997) argues that the narrative of distress organizes symptoms, constructs the course of the disease, and provides an explanatory framework for suffering, so that individual experiences can be culturally absorbed and socially understood (Hyden 1997).
+
 In this sense, the pain narrative is not the same as a medical diagnosis or the entirety of life writing, but rather a more structural and social process of transformation, focusing on how painful experiences can become shareable forms of meaning.  
 
 ## 2. Explication  
