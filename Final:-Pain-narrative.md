@@ -26,7 +26,7 @@ This tension reveals the complex position of pain between experience and languag
 In addition, ‘pain’, as an internal experience that cannot be externally verified, also raises philosophical questions about ‘subjectivity’, ‘privacy’, and ‘incorrigibility’. As Stanford Encyclopedia of Philosophy summarized about Kripke’s idea of ‘incorrigible’ is that you feel pain when you feel it, and this constitutes the unique place of pain between language, experience, and existence (Stanford Encyclopedia of Philosophy 2019). \
 Thus, the use of pain as a narrative object is not merely a textual rhetoric or a medical practice, but a social practice in response to this philosophical paradox. The narration pulls the ‘ineffable’ into a communicable framework, and also constitutes the subjects reclaim of his own bodily experience.\
 
-###3.2 Pain and unspeakability
+### 3.2 Pain and unspeakability
 
 Scarry (1985) states that pain has the power to ‘destroy language’, it destroys the ideographic system and disconnects the individual from the world. The certainty of pain resides in the body of the feeler, while the listener can only hear it in doubt – a paradox that pain faces as a subjective experience that is difficult to share (Scarry 1985).\
 However, it is precisely because of this ineffable that narrative becomes a form of response: pain narrative is an attempt to turn silence into sound, moaning into structural language.\
