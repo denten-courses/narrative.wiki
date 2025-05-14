@@ -1,6 +1,4 @@
-# Pain Narrative  
-
-## 1. Definition  
+ ## 1. Definition  
 
 Pain narrative refers to the individual’s construction of pain in physical phenomena or emotional experiences into a meaning system that can be understood, communicated, remembered, and shared through the form of narration.
 
