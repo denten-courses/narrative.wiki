@@ -63,7 +63,8 @@ In this way, the pain narrative is essentially a mechanism for socializing exper
 
 ### 3.4 Emotions, fantasies, and pain narratives of the consumption society
 
-Modern philosophical and social theories also reveal the logical structure of pain narrative in the consumer society. Jantzen et al. (2012) point out that emotions(no matter pain or pleasure) are always intertwined with consumer behavior.\
+Modern philosophical and social theories also reveal the logical structure of pain narrative in the consumer society. Jantzen et al. (2012) point out that emotions(no matter pain or pleasure) are always intertwined with consumer behavior.
+
 Campbell (2018) goes a step further in his theory of ‘self-fantasy hedonism’ that the pleasure of modern consumption does not arise from actual stimuli, but from the psychological process of grasping meaning through fantasy. In daily life, people maintain psychological stability through the emotional chain of ‘fantasy-pain-fantasy-consumption’: moderate pain promotes new fantasies, while unsatisfying fantasies stimulate consumption behavior, so that individuals maintain the pursuit of meaning and pleasure (Campbell 2018).
 
 Illouz (2009) combines this mechanism with ‘romantic capitalism’, arguing that pain becomes a hub for emotions and consumption in love narratives and fan culture. She analyzed that after the novelty of the product fades, the market arouses the desire to consume by stimulating painful emotions such as jealousy, loss, and anxiety; Fans, on the other hand, form narrative connections through the celebrity ‘fantasy’, turning these into emotional engagement (Illouz 2009).
