@@ -4,6 +4,7 @@ Keywords:
 
 - [Event](Event)
 - [Plot](Plot)
+- [Pain Narrative]
 - [Seriality (in Architecture)](https://github.com/denten-courses/narrative/wiki/Seriality-in-Architecture#seriality-in-architecture)
 
 Recent Work in Narratology:
