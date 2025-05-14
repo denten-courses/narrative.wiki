@@ -136,13 +136,13 @@ Hydén, Lars-Christer. 1997. ‘Illness and Narrative.’ Sociology of Health & 
 Illouz, Eva. 2009. ‘Emotions, Imagination and Consumption: A New Research Agenda.’ Journal of Consumer Culture 9 (3): 377–413.  https://doi.org/10.1177/1469540509342053.  
 ———. 2012. Why Love Hurts: A Sociological Explanation. Polity.  
 ———. 2019. The End of Love: A Sociology of Negative Relations. Oxford University Press.  
-Jantzen, Christian, James Fitchett, Per Østergaard, and Mikael Vetner. 2012. ‘Just for Fun? The Emotional Regime of Experiential Consumption.’ Marketing Theory 12 (2): 137–54. https://doi.org/10.1177/1470593112441565.  
-Kastanakis, Minas N., Solon Magrizos, and Katerina Kampouri. 2022. ‘Pain (and Pleasure) in Marketing and Consumption: An Integrative Literature Review and Directions for Future Research.’ Journal of Business Research 140 (February):189–201. https://doi.org/10.1016/j.jbusres.2021.11.071.  
-Kleinman, Arthur. 2020. The Illness Narratives: Suffering, Healing, and the Human Condition. New York: Basic Books.  
-Meza, James P, and Daniel S Passerman. 2011. Integrating Narrative Medicine and Evidence-Based Medicine. 0 ed. CRC Press. https://doi.org/10.1201/9781785231001.  
-Mintz, Susannah B. 2011. ‘On a Scale from 1 to 10: Life Writing and Lyrical Pain.’ Journal of Literary & Cultural Disability Studies 5 (3): 243–59.  
-Morris, David B. 2001. ‘Narrative, Ethics, and Pain: Thinking with Stories.’ Narrative 9 (1): 55–77.  
-Scarry, Elaine. 1985. The Body in Pain: The Making and Unmaking of the World. New York: Oxford University Press.  
-Scott, Rebecca, Julien Cayla, and Bernard Cova. 2017. ‘Selling Pain to the Saturated Self.’ Edited by Eileen Fischer and Robert Kozinets. Journal of Consumer Research 44 (1): 22–43. https://doi.org/10.1093/jcr/ucw071.  
-Shapiro, Johanna. 2011. ‘Illness Narratives: Reliability, Authenticity and the Empathic Witness.’ Medical Humanities 37 (2). https://doi.org/10.1136/jmh.2011.007328.  
-Woods, Angela. 2011. ‘The Limits of Narrative: Provocations for the Medical Humanities.’ Medical Humanities 37 (2). https://doi.org/10.1136/medhum-2011-010045.  
+- Jantzen, Christian, James Fitchett, Per Østergaard, and Mikael Vetner. 2012. ‘Just for Fun? The Emotional Regime of Experiential Consumption.’ Marketing Theory 12 (2): 137–54. https://doi.org/10.1177/1470593112441565.  
+- Kastanakis, Minas N., Solon Magrizos, and Katerina Kampouri. 2022. ‘Pain (and Pleasure) in Marketing and Consumption: An Integrative Literature Review and Directions for Future Research.’ Journal of Business Research 140 (February):189–201. https://doi.org/10.1016/j.jbusres.2021.11.071.  
+- Kleinman, Arthur. 2020. The Illness Narratives: Suffering, Healing, and the Human Condition. New York: Basic Books.  
+- Meza, James P, and Daniel S Passerman. 2011. Integrating Narrative Medicine and Evidence-Based Medicine. 0 ed. CRC Press. https://doi.org/10.1201/9781785231001.  
+- Mintz, Susannah B. 2011. ‘On a Scale from 1 to 10: Life Writing and Lyrical Pain.’ Journal of Literary & Cultural Disability Studies 5 (3): 243–59.  
+- Morris, David B. 2001. ‘Narrative, Ethics, and Pain: Thinking with Stories.’ Narrative 9 (1): 55–77.  
+- Scarry, Elaine. 1985. The Body in Pain: The Making and Unmaking of the World. New York: Oxford University Press.  
+- Scott, Rebecca, Julien Cayla, and Bernard Cova. 2017. ‘Selling Pain to the Saturated Self.’ Edited by Eileen Fischer and Robert Kozinets. Journal of Consumer Research 44 (1): 22–43. https://doi.org/10.1093/jcr/ucw071.  
+- Shapiro, Johanna. 2011. ‘Illness Narratives: Reliability, Authenticity and the Empathic Witness.’ Medical Humanities 37 (2). https://doi.org/10.1136/jmh.2011.007328.  
+- Woods, Angela. 2011. ‘The Limits of Narrative: Provocations for the Medical Humanities.’ Medical Humanities 37 (2). https://doi.org/10.1136/medhum-2011-010045.  
