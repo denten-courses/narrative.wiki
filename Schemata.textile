@@ -1,4 +1,4 @@
-Schema/Schemata
+Schemata 
 
 	
 Before its rise to prominence in the field of narratology, schemata were already an important grounding concept in the fields of mathematics, philosophy, and theology. Both Plato and Aristotle used the term to describe figures that help to build a process of logical reasoning. From these early usages a (long) history of schemata can be traced which demonstrates their crucial function within the field of logical philosophy.
@@ -14,7 +14,7 @@ Furthermore, as in the case of Fludernik, factors besides and outside of the tex
 These wider applications of what we might call “schema theories” show not only the flexibility of the concept, but also its possible recursivity. Once the producers of what we might loosely call ‘text’ (like advertisers or politicians), are consciously targeting the pre-existing schemata of their audiences, these schemata are no longer the result of a broad category like “experience,” but instead the products of intentional construction. For narratology, the question of schemata therefore becomes all the more difficult as researchers attempt to parse which schemata are “natural” and which are “artificial” – even as such a difference becomes harder to identify. 
 
 
-
+Patrick Woodard
 
 
 
