@@ -57,3 +57,5 @@ Reading List:
 [Mani](Mani), Inderjeet. The Imagined Moment: Time, Narrative, and Computation. Lincoln: University of Nebraska Press, 2010.
 
 [Radvansky](Radvansky), Gabriel A., and Zacks, Jeffrey M. (2014). _Event Cognition_.
+
+[Bachelard](Bachelard), Gaston. "The House from Cellar to Garret." _The Poetics of Space_, Beacon Press, 1958.
