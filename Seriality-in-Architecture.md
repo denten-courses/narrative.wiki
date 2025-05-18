@@ -35,6 +35,7 @@ Modern-day infrastructures and logistics provide another domain in which seriali
 ### Conclusion
 Seriality in architecture is far from a neutral aesthetic strategy. Like narrative seriality, it plays a fundamental role in shaping perception, it structures expectation, and it even encodes ideologies. Consequently, I see seriality in architecture as a powerful and generative analytic for understanding how space is organized, experienced, and instrumentalized. It bridges formal repetition with temporal sequence, and reads visual patterns in concert with embodied movement. Whether in sacred processions, industrial housing, colonial logistics, or transposed into fiction, architectural seriality structures the built environment and significantly drives the production and reception of space. By appropriating a term from narrative theory, architectural discourse gains a lens through which to interpret spatial storytelling, systemic repetition, techno-social contingencies, and–consequently–a deeper grasp of the politics and narrative possibilities of built form.
 
+Samuel Fox
 
 
 ### Bibliography
