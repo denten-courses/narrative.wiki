@@ -16,7 +16,12 @@ Gérard Genette’s similarly foundational text, Narrative Discourse: An Essay i
 
 Genette goes on to distinguish two types of narrative: “one with the narrator absent from the story he tells . . . the other with the narrator present as a character in the story he tells.”5 The former situation he calls heterodiegetic, and the latter homodiegetic. Genette also distinguishes between extradiegetic narrative, or narrative in which the narrator is outside the story world, and intradiegetic narrative, in which the narrator is a part of the story world. These terms produce the following 2x2 matrix:
 
-Figure 1. From Narrative Discourse, pp. 248. 
+|         | Extradiegetic | Intradiegetic |
+|---------|---------------|--------------|
+|Heterodiegetic|Homer|Scheherazade|
+|Homodiegetic|Gil Blas, Marcel|Ulysses|
+
+Figure 1. Reproduction of figure from Narrative Discourse, pp. 248. 
 
 # Other Typologies
 Despite these critiques, scholars of narrative both before and after Booth and Genette have expressed interest in first-person narration as an object of study.
@@ -25,7 +30,12 @@ In her influential study Transparent Minds: Narrative Modes for Presenting Consc
 
 Cohn’s study examines first person narration from the lens of memory and chronology, and she presents the following typology:
 
-Figure 2. From Transparent Minds, pp. 184.
+|         | Narrative Presentation | Monologue Presentation |
+|---------|---------------|--------------|
+|Chronology|Autobiographical Narrative (David Copperfield)|Autobiographical Monologue (A Gentle Creature|
+|A-chronology|Memory Narrative (Free Fall)|Memory Monologue (The Sound and the Fury)|
+
+Figure 2. Reproduction of figure from Transparent Minds, pp. 184.
 
 As another example, Suzanne Keen treats the topic of “narrators” in her 2003 study Narrative Form. She argues with respect to the pronoun “I,”  “The use of the pronoun alone does not make a first person narration. Instead, first-person narration, or self-narration, indicates those narratives in which the narrator is also a character, where the narrator and characters coexist in the story world, and the narrator refers to himself or herself as ‘I.’”8 She notes different varieties of first-person narration, including narration in which the experiencing self is also the protagonist, or “fictional autobiographies”; first-person narrators who focus on the actions of others; and “plural first-person narration,” which narrates a collective voice. Keen notes that “fictional autobiographies” may be further differentiated into “consonant” or “dissonant” types, that is, the narrative “may present the experiences of the protagonist-self as reported by a narrating self positioned very close to the experiences (consonant narration), or it may emphasize the altered perceptions made possible by a gap in time between experiences and narration (dissonant narration).9
  
